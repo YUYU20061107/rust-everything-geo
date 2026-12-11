@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-0.01,-0.01],[0.01,-0.01],[0.01,0.01],[-0.01,0.01],[-0.01,-0.01]]]},"properties":{"zname":"Z1","pop":100}},{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[0.02,0.02],[0.04,0.02],[0.04,0.04],[0.02,0.04],[0.02,0.02]]]},"properties":{"zname":"Z2","pop":200}}]}

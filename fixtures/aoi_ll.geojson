@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[0.005,0.005],[0.025,0.005],[0.025,0.025],[0.005,0.025],[0.005,0.005]]]},"properties":{"aname":"AOI"}}]}
