@@ -1,0 +1,1 @@
+{"additionalProperties":false,"properties":{"gates":{"description":"omitted = all gates","items":{"enum":["crs","nodata","resample","extent","topology","units"],"type":"string"},"type":"array"},"handle":{"type":"string"}},"required":["handle"],"type":"object"}

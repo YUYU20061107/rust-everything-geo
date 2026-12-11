@@ -1,0 +1,1 @@
+{"additionalProperties":false,"properties":{"inputs":{"additionalProperties":{"type":"string"},"description":"semantic name -> ds_ handle","type":"object"},"pipe":{"description":"Geo-Pipe text, e.g. load @in | buffer 500m as buf | clip @aoi | export to ./o.gpkg","type":"string"}},"required":["pipe","inputs"],"type":"object"}
