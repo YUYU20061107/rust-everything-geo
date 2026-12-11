@@ -1,0 +1,23 @@
+{
+ "total": 213,
+ "counts": {
+  "verified": 211,
+  "declared": 2,
+  "unverified": 0
+ },
+ "verified_share": 0.9906103286384976,
+ "verified_or_declared_share": 1.0,
+ "oracle": {
+  "pyproj": "3.8.0",
+  "proj": "9.8.1",
+  "rasterio": "1.5.2",
+  "gdal": "3.12.2",
+  "terrio-crs": "0.3.2 (crates.io, as pinned in p1 Cargo.lock)"
+ },
+ "thresholds": {
+  "verified_fwd_m": 0.01,
+  "verified_rt_m": 0.001,
+  "declared_fwd_m": 1.0
+ },
+ "oracle_disagreements": []
+}
