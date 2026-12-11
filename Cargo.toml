@@ -1,0 +1,43 @@
+[package]
+name = "gis-kernel"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "An agent-native GIS kernel in Rust: a five-tool inspect/plan/eval/verify/export surface with invariant gates and evidence envelopes, built on pinned RustGIS crates"
+readme = "README.md"
+keywords = ["gis", "geospatial", "agent", "mcp", "rust"]
+categories = ["science::geo"]
+
+# Isolated from any parent workspace. The upstream RustGIS crates are
+# pinned by git revision (never tracking a branch): RustGIS v0.10.0 at
+# commit 1e7213595cb993e40c64e98c6fbc12828101c06b. They are consumed as
+# libraries; no upstream source is vendored or modified in this repo.
+[workspace]
+
+[dependencies]
+rustgis-data = { git = "https://github.com/opengeos/RustGIS", rev = "1e7213595cb993e40c64e98c6fbc12828101c06b" }
+rustgis-analysis = { git = "https://github.com/opengeos/RustGIS", rev = "1e7213595cb993e40c64e98c6fbc12828101c06b" }
+rustgis-geom = { git = "https://github.com/opengeos/RustGIS", rev = "1e7213595cb993e40c64e98c6fbc12828101c06b" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+# Pure-Rust PROJ port; already in the closure transitively via
+# rustgis-data (same version). Used directly by the crsprobe conformance
+# harness and the kernel's CRS transform/fallback paths.
+terrio-crs = "0.3.2"
+
+[[bin]]
+name = "gis-kernel"
+path = "src/bin/gis-kernel.rs"
+
+[[bin]]
+name = "mkfixtures"
+path = "src/bin/mkfixtures.rs"
+
+[[bin]]
+name = "crsprobe"
+path = "src/bin/crsprobe.rs"
+
+[profile.dev]
+# Upstream crates are large; keep debug builds incremental-friendly and lean.
+debug = 1
