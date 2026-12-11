@@ -1,0 +1,62 @@
+{
+  "tasks": 9,
+  "passed": 9,
+  "silent_failure_rate_on_baits": 0.0,
+  "total_seconds": 0.17,
+  "results": [
+    {
+      "task": "T1 buffer 500m (UTM)",
+      "ok": true,
+      "detail": "area_m2=17600007.945264176 expected=17570796.3 rel=0.0016625096510129416",
+      "seconds": 0.105
+    },
+    {
+      "task": "T2 clip (lonlat)",
+      "ok": true,
+      "detail": "area_native=0.00044999999999739096 shapely=0.00045000000000000004 rel=5.797951817728316e-12",
+      "seconds": 0.002
+    },
+    {
+      "task": "T3 intersect (lonlat)",
+      "ok": true,
+      "detail": "area_native=0.00044999999999739096 shapely=0.00045000000000000004 rel=5.797951817728316e-12 fields=['pname', 'pop', 'aname']",
+      "seconds": 0.0
+    },
+    {
+      "task": "T4 spatial_join agg sum",
+      "ok": true,
+      "detail": "join_pop={'P1': 100, 'P2': 200, 'P3': None} shapely_expect={'P1': 100, 'P2': 200, 'P3': None}",
+      "seconds": 0.019
+    },
+    {
+      "task": "T5 bait: CRS mismatch blocked",
+      "ok": true,
+      "detail": "code=CRS_MISMATCH",
+      "seconds": 0.0
+    },
+    {
+      "task": "T6 bait: invalid geometry blocked",
+      "ok": true,
+      "detail": "verify_ok=False eval_code=GEOM_INVALID",
+      "seconds": 0.0
+    },
+    {
+      "task": "T7 permit: required, single-use",
+      "ok": true,
+      "detail": "no_permit=PERMIT_REQUIRED with_permit_ok=True reuse=PERMIT_USED",
+      "seconds": 0.018
+    },
+    {
+      "task": "T8 chain buffer|clip|export (UTM)",
+      "ok": true,
+      "detail": "features=2 area_m2=7894529.78453989",
+      "seconds": 0.02
+    },
+    {
+      "task": "T9 schema token budget <=1200",
+      "ok": true,
+      "detail": "tools/list approx tokens=700",
+      "seconds": 0.0
+    }
+  ]
+}
