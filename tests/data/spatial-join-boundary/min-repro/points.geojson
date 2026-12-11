@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","name":"points","crs":{"type":"name","properties":{"name":"EPSG:32649"}},"features":[
+{"type":"Feature","geometry":{"type":"Point","coordinates":[600123.362,2501999.998]},"properties":{"pid":7061,"val":61}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[600500.0,2501500.0]},"properties":{"pid":1,"val":1}}
+]}

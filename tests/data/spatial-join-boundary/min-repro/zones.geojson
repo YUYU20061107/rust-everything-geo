@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","name":"zones","crs":{"type":"name","properties":{"name":"EPSG:32649"}},"features":[
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[600000,2501000],[601000,2501000],[601000,2502000],[600000,2502000],[600000,2501000]]]},"properties":{"zone_id":"Z10"}},
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[600000,2502000],[601000,2502000],[601000,2503000],[600000,2503000],[600000,2502000]]]},"properties":{"zone_id":"Z20"}}
+]}
