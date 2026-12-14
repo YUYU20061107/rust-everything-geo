@@ -1,0 +1,8 @@
+[package]
+name = "geo-vpr-score"
+version = "0.1.0"
+edition = "2021"
+description = "Offline visual-place retrieval evaluation with explicit binary relevance and ranked queries"
+
+[profile.release]
+strip = "symbols"

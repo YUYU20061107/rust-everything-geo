@@ -1,0 +1,5 @@
+id,role,ref_x,ref_y,ref_z,est_x,est_y,est_z
+control-01,control,10,10,5,110,-90,25
+check-A,check,100,220,5,103,224,3
+check-B,check,110,230,7,110,230,10
+check-C,check,120,240,9,120,240,9

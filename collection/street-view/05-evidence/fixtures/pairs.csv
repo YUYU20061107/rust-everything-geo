@@ -1,0 +1,4 @@
+id_a,id_b,year_a,year_b,distance_m,heading_delta_deg,radius_m,max_heading_deg,missing_heading
+"岛,""A""",city-b,2018,2021,1.1119508025971057,5,20,10,allow
+"岛,""A""",city-d,2018,2021,0,,20,10,allow
+east-2022,west-2024,2022,2024,11.11950802361157,2,20,10,allow

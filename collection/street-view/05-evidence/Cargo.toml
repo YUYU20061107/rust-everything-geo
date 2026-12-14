@@ -1,0 +1,6 @@
+[package]
+name = "geo-evidence"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Offline GeoJSON evidence layers from cross-year street-view candidates"

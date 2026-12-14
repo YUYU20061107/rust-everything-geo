@@ -1,0 +1,330 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "s0",
+      "bbox": [
+        113.1,
+        22.86,
+        113.16,
+        22.9
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.1,
+              22.86
+            ],
+            [
+              113.16,
+              22.86
+            ],
+            [
+              113.16,
+              22.9
+            ],
+            [
+              113.1,
+              22.9
+            ],
+            [
+              113.1,
+              22.86
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2025-01-01T00:00:00Z"
+      },
+      "links": [],
+      "assets": {
+        "B04": {
+          "href": "./s0_B04.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "B08": {
+          "href": "./s0_B08.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "SCL": {
+          "href": "./s0_SCL.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "s1",
+      "bbox": [
+        113.1,
+        22.86,
+        113.16,
+        22.9
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.1,
+              22.86
+            ],
+            [
+              113.16,
+              22.86
+            ],
+            [
+              113.16,
+              22.9
+            ],
+            [
+              113.1,
+              22.9
+            ],
+            [
+              113.1,
+              22.86
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2025-01-11T00:00:00Z"
+      },
+      "links": [],
+      "assets": {
+        "B04": {
+          "href": "./s1_B04.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "B08": {
+          "href": "./s1_B08.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "SCL": {
+          "href": "./s1_SCL.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "s2",
+      "bbox": [
+        113.1,
+        22.86,
+        113.16,
+        22.9
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.1,
+              22.86
+            ],
+            [
+              113.16,
+              22.86
+            ],
+            [
+              113.16,
+              22.9
+            ],
+            [
+              113.1,
+              22.9
+            ],
+            [
+              113.1,
+              22.86
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2025-01-21T00:00:00Z"
+      },
+      "links": [],
+      "assets": {
+        "B04": {
+          "href": "./s2_B04.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "B08": {
+          "href": "./s2_B08.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "SCL": {
+          "href": "./s2_SCL.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "s3",
+      "bbox": [
+        113.1,
+        22.86,
+        113.16,
+        22.9
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.1,
+              22.86
+            ],
+            [
+              113.16,
+              22.86
+            ],
+            [
+              113.16,
+              22.9
+            ],
+            [
+              113.1,
+              22.9
+            ],
+            [
+              113.1,
+              22.86
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2025-02-01T00:00:00Z"
+      },
+      "links": [],
+      "assets": {
+        "B04": {
+          "href": "./s3_B04.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "B08": {
+          "href": "./s3_B08.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "SCL": {
+          "href": "./s3_SCL.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "stac_version": "1.0.0",
+      "id": "s4",
+      "bbox": [
+        114.1,
+        22.86,
+        114.16,
+        22.9
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              114.1,
+              22.86
+            ],
+            [
+              114.16,
+              22.86
+            ],
+            [
+              114.16,
+              22.9
+            ],
+            [
+              114.1,
+              22.9
+            ],
+            [
+              114.1,
+              22.86
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "datetime": "2025-01-22T00:00:00Z"
+      },
+      "links": [],
+      "assets": {
+        "B04": {
+          "href": "./s4_B04.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "B08": {
+          "href": "./s4_B08.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        },
+        "SCL": {
+          "href": "./s4_SCL.tif",
+          "type": "image/tiff; application=geotiff",
+          "roles": [
+            "data"
+          ]
+        }
+      }
+    }
+  ]
+}

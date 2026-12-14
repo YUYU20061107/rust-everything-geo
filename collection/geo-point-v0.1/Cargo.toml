@@ -1,0 +1,9 @@
+[package]
+name = "geo-point"
+version = "0.1.0"
+edition = "2021"
+description = "Streaming LAS 1.2 audit with coordinate-space bounding-box selection"
+publish = false
+
+[profile.release]
+strip = true

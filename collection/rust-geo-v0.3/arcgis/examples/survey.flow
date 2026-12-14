@@ -1,0 +1,9 @@
+# Both files must already be in the same projected metre grid.
+version=2
+units=m
+buffer.input=stations.csv
+buffer.crs=EPSG:32649
+buffer.radius=5
+join.input=observations.csv
+join.crs=EPSG:32649
+stats.field=reading

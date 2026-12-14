@@ -1,0 +1,24 @@
+{
+  "schema":"geo-vpr-score/1",
+  "policy":{"positive":"relevance=1","unjudged":"occupy rank; not a hit","missing_ranking":"zero","no_positives":"excluded","mrr":"first hit over supplied ranks"},
+  "evaluated_queries":4,
+  "covered_queries":3,
+  "missing_ranking_queries":1,
+  "unscored_queries":2,
+  "no_positive_queries":1,
+  "no_truth_queries":1,
+  "unjudged_candidates":2,
+  "unjudged_candidates_on_evaluated_queries":1,
+  "query_coverage":0.75,
+  "hits_at_k":{"1":1,"5":2,"10":2},
+  "recall_at_k":{"1":0.25,"5":0.5,"10":0.5},
+  "mrr":0.375,
+  "per_query":[
+    {"query_id":"q1","status":"hit","positive_count":2,"ranked_candidates":2,"unjudged_candidates":0,"first_positive_rank":1},
+    {"query_id":"q2","status":"hit","positive_count":1,"ranked_candidates":2,"unjudged_candidates":0,"first_positive_rank":2},
+    {"query_id":"q3","status":"missing_ranking","positive_count":1,"ranked_candidates":0,"unjudged_candidates":0,"first_positive_rank":null},
+    {"query_id":"q4","status":"no_positives","positive_count":0,"ranked_candidates":1,"unjudged_candidates":0,"first_positive_rank":null},
+    {"query_id":"q5","status":"miss","positive_count":1,"ranked_candidates":1,"unjudged_candidates":1,"first_positive_rank":null},
+    {"query_id":"q6","status":"no_truth","positive_count":0,"ranked_candidates":1,"unjudged_candidates":1,"first_positive_rank":null}
+  ]
+}

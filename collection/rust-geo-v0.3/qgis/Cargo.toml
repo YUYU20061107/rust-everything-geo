@@ -1,0 +1,9 @@
+[package]
+name = "geo-vector"
+version = "0.3.0"
+edition = "2021"
+description = "Agent-friendly polygon overlay for local GeoJSON and GeoPackage"
+publish = false
+
+[profile.release]
+strip = true

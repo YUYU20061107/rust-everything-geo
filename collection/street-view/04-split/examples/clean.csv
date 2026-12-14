@@ -1,0 +1,5 @@
+id,split,lat,lon,route_id
+1,train,24.1,115.2,train-01
+2,train,24.1,115.2,train-01
+3,validation,24.2,115.3,val-01
+4,test,24.3,115.4,test-01

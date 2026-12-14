@@ -1,0 +1,9 @@
+query_id,candidate_id,relevance
+q1,road_a,1
+q1,road_b,1
+q1,other,0
+q2,road_c,1
+q2,other,0
+q3,road_d,1
+q4,other,0
+q5,road_e,1

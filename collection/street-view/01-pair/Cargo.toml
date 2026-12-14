@@ -1,0 +1,7 @@
+[package]
+name = "geo-pair"
+version = "0.1.0"
+edition = "2021"
+description = "Offline street-view metadata candidate matcher"
+
+[dependencies]

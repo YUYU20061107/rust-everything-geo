@@ -1,0 +1,8 @@
+query_id,candidate_id,rank,score
+q1,road_b,1,0.93
+q1,road_a,2,0.91
+q2,road_c,2,0.64
+q2,other,1,0.88
+q4,other,1,0.73
+q5,unjudged,1,0.63
+q6,unknown,1,1.0
